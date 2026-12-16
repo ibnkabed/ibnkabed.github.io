@@ -241,7 +241,11 @@ h1 {
 
 /* ---------- تطبيقاتي ---------- */
 
-.apps { gap: 10px 22px; }
+/* التباعد يضيق كلما زادت التطبيقات، حتى ستة في السطر بتباعد «Follow Me» */
+.apps { gap: 10px 40px; }
+.apps:has(> li:nth-child(4)) { column-gap: 28px; }
+.apps:has(> li:nth-child(5)) { column-gap: 18px; }
+.apps:has(> li:nth-child(6)) { column-gap: 10px; }
 .apps li {
   display: flex;
   flex-direction: column;
