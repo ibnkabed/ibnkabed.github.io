@@ -242,10 +242,10 @@ h1 {
 /* ---------- تطبيقاتي ---------- */
 
 /* التباعد يضيق كلما زادت التطبيقات، حتى ستة في السطر بتباعد «Follow Me» */
-.apps { gap: 10px 40px; }
-.apps:has(> li:nth-child(4)) { column-gap: 28px; }
-.apps:has(> li:nth-child(5)) { column-gap: 18px; }
-.apps:has(> li:nth-child(6)) { column-gap: 10px; }
+.links.apps { gap: 10px 40px; }  /* بالفئتين معًا حتى لا يغلبه تباعد الجوال في .links */
+.links.apps:has(> li:nth-child(4)) { column-gap: 28px; }
+.links.apps:has(> li:nth-child(5)) { column-gap: 18px; }
+.links.apps:has(> li:nth-child(6)) { column-gap: 10px; }
 .apps li {
   display: flex;
   flex-direction: column;
