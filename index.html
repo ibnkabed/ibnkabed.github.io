@@ -474,7 +474,7 @@ footer {
 .platforms a[data-shelf="ios"] > svg { height: 25px; }
 .platforms a[data-shelf="and"] > svg { height: 16px; }
 /* the frames at the size of the page's other icons (owner, 2026-12-20): 46 px tall like the circles of Follow Me
-   and My Stories, the monitor 38 px with an 8 px stand, everything else in the same ratio (0.84) */
+   and My Novels, the monitor 38 px with an 8 px stand, everything else in the same ratio (0.84) */
 .platforms.platforms { gap: 0 26px; }
 .platforms a[data-shelf="mac"], .platforms a[data-shelf="win"] { width: 58px; height: 38px; border-radius: 4px; margin: 0 0 8px; }
 .platforms a[data-shelf="mac"]::after, .platforms a[data-shelf="win"]::after { width: 20px; height: 7px;
@@ -487,7 +487,7 @@ footer {
 .platforms a[data-shelf="ios"] > svg { height: 21px; }
 .platforms a[data-shelf="and"] > svg { height: 13.5px; }
 /* the same size and spacing rule as the page's other icons (owner, 2026-12-20): every frame fits the circles'
-   46 x 46 box (a monitor 46 wide with its stand, a phone 46 tall); the labels follow below as in My Stories (7 px),
+   46 x 46 box (a monitor 46 wide with its stand, a phone 46 tall); the labels follow below as in My Novels (7 px),
    and the gaps come from the page's own .links.apps rule (28 px for four) */
 .platforms.platforms { gap: 10px 28px; }
 .platforms li { position: static; padding-bottom: 0; gap: 7px; }
@@ -528,7 +528,7 @@ footer {
     <span class="place">Hail, Saudi Arabia</span>
   </p>
 
-  <p class="divider">My Stories</p>
+  <p class="divider">My Novels</p>
 
   <ul class="links apps stories">
     <li><a href="#story-rewinders" role="button" aria-expanded="false" aria-controls="shelf-stories" data-shelf="rewinders" style="--brand:#C9A25E;--k:1.4" aria-label="The Rewinders: FICTION · MYSTERY · THRILLERS · FANTASY"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="m-rewinders"><circle cx="12" cy="3.1" r="1.8" fill="none" stroke="#fff" stroke-width="1.5"/><rect x="10.7" y="4.6" width="2.6" height="2" rx=".5" fill="#fff"/><circle cx="12" cy="14.2" r="8.6" fill="#fff"/><circle cx="12" cy="14.2" r="6.2" fill="#000"/><line x1="12" y1="14.2" x2="8.4" y2="11.6" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><line x1="12" y1="14.2" x2="16.4" y2="11" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="14.2" r="1.3" fill="#fff"/></mask><rect width="24" height="24" mask="url(#m-rewinders)"/></svg></a><span class="app-name">The Rewinders</span><span class="app-tip fit" role="tooltip">FICTION · MYSTERY · THRILLERS · FANTASY<small>Coming soon to bookstores</small></span></li>
@@ -678,7 +678,7 @@ var DEFAULT_THEME = "night";
 </script>
 
 <script>
-/* one bubble per section (My Stories, My Apps), each opened by the buttons that name it in aria-controls */
+/* one bubble per section (My Novels, My Apps), each opened by the buttons that name it in aria-controls */
 document.querySelectorAll(".shelf").forEach(function (shelf) {
   var arrow = shelf.querySelector(".shelf__arrow");
   var bubble = shelf.querySelector(".shelf__bubble");
